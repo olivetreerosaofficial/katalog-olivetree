@@ -24,6 +24,17 @@
   </header>
 
   <main class="container">
+    <div class="search-box" role="search">
+      <label for="search-input" class="sr-only">Cari produk</label>
+      <svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true">
+        <circle cx="11" cy="11" r="7"></circle>
+        <line x1="16.5" y1="16.5" x2="21" y2="21"></line>
+      </svg>
+      <input type="search" id="search-input" class="search-input"
+             placeholder="Cari produk, brand, atau kategori…" autocomplete="off" enterkeyhint="search" />
+      <button type="button" class="search-clear" id="search-clear" aria-label="Hapus pencarian" hidden>&times;</button>
+    </div>
+    <div class="search-info" id="search-info" aria-live="polite" hidden></div>
     <div class="grid" id="grid-produk"></div>
     <div class="empty-state" id="empty-state" hidden></div>
   </main>

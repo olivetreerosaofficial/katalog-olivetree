@@ -13,7 +13,12 @@
   var emptyState = $('empty-state');
   var overlay = $('modal-overlay');
   var tombolBeli = $('modal-beli');
+  var searchInput = $('search-input');
+  var searchClear = $('search-clear');
+  var searchInfo = $('search-info');
   var kartuList = [];
+  var kategoriAktif = 'all';
+  var kataKunci = '';
   var produkAktif = null;
   var pemicuModal = null;
 
@@ -48,6 +53,17 @@
     return String(p.kategori || '').trim().toLowerCase();
   }
 
+  // Huruf kecil + buang aksen, supaya "Cafe" cocok dengan "Café"
+  function normalisasi(s) {
+    s = String(s || '').toLowerCase();
+    if (s.normalize) s = s.normalize('NFD').replace(/[̀-ͯ]/g, '');
+    return s;
+  }
+
+  function teksPencarian(p) {
+    return normalisasi([p.nama, p.kategori, p.sku, p.deskripsi].join(' '));
+  }
+
   function tampilkanPesan(teks) {
     emptyState.textContent = teks;
     emptyState.hidden = false;
@@ -68,6 +84,7 @@
     kartu.setAttribute('aria-label', 'Lihat detail ' + (p.nama || 'produk'));
     kartu.tabIndex = 0;
     kartu.dataset.kategori = kunciKategori(p);
+    kartu.dataset.cari = teksPencarian(p);
 
     var foto = daftarFoto(p);
     if (foto.length) {
@@ -140,19 +157,60 @@
   function pilihKategori(kunci, tombol) {
     nav.querySelectorAll('.kategori-btn').forEach(function (b) { b.classList.remove('active'); });
     tombol.classList.add('active');
+    kategoriAktif = kunci;
+    terapkanFilter();
+    tutupNavMobile();
+  }
 
+  // ---------- Filter: kategori + pencarian ----------
+  function terapkanFilter() {
+    // Semua kata harus ada (urutan bebas): "kors blue" cocok dengan "Michael Kors ... Blue"
+    var kata = normalisasi(kataKunci).split(/\s+/).filter(Boolean);
     var tampil = 0;
+
     kartuList.forEach(function (k) {
-      var cocok = kunci === 'all' || k.dataset.kategori === kunci;
+      var cocok = (kategoriAktif === 'all' || k.dataset.kategori === kategoriAktif) &&
+        kata.every(function (w) { return k.dataset.cari.indexOf(w) !== -1; });
       k.hidden = !cocok;
       if (cocok) tampil++;
     });
 
-    if (tampil === 0) tampilkanPesan('Tidak ada produk di kategori ini.');
-    else emptyState.hidden = true;
+    var q = kataKunci.trim();
+    if (q) {
+      searchInfo.textContent = tampil + ' produk ditemukan untuk "' + q + '"' +
+        (kategoriAktif !== 'all' ? ' di kategori ' + kategoriAktif.toUpperCase() : '');
+      searchInfo.hidden = false;
+    } else {
+      searchInfo.hidden = true;
+    }
 
-    tutupNavMobile();
+    if (tampil > 0) emptyState.hidden = true;
+    else if (q && kategoriAktif !== 'all') tampilkanPesan('Tidak ditemukan di kategori ini. Coba pilih ALL PRODUCTS atau kata lain.');
+    else if (q) tampilkanPesan('Produk tidak ditemukan. Coba kata lain.');
+    else tampilkanPesan('Tidak ada produk di kategori ini.');
   }
+
+  var timerCari = null;
+  searchInput.addEventListener('input', function () {
+    searchClear.hidden = !searchInput.value;
+    clearTimeout(timerCari);
+    timerCari = setTimeout(function () {
+      kataKunci = searchInput.value;
+      terapkanFilter();
+    }, 150);
+  });
+
+  searchInput.addEventListener('keydown', function (e) {
+    if (e.key === 'Enter') searchInput.blur(); // tutup keyboard di HP
+  });
+
+  searchClear.addEventListener('click', function () {
+    searchInput.value = '';
+    searchClear.hidden = true;
+    kataKunci = '';
+    terapkanFilter();
+    searchInput.focus();
+  });
 
   hamburger.addEventListener('click', function () {
     var buka = nav.classList.toggle('open');
