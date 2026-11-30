@@ -69,8 +69,8 @@ window.PRODUCTS = [
     "nama": "LGP Tote Brick Medium",
     "kategori": "Bag",
     "harga": 2000000,
-    "jumlah": 4,
-    "deskripsi": "LGP Tote Brick Medium \n\n✅ 100% Original and authentic \n✅ Tag \n✅ New old Series\n✅ Color: Red (M)",
+    "jumlah": 3,
+    "deskripsi": "LGP Tote Brick Medium\n\n✅ 100% Original and authentic \n✅ Tag \n✅ New old Series\n✅ Color: Red (M)",
     "foto": [
       "images/produk/p9-1.jpg",
       "images/produk/p9-2.jpg"
@@ -774,21 +774,6 @@ window.PRODUCTS = [
       "images/produk/p68-1.jpg",
       "images/produk/p68-2.jpg",
       "images/produk/p68-3.jpg"
-    ]
-  },
-  {
-    "nama": "Furla Metropolis Shoulder Bag Leather Black",
-    "kategori": "Bag",
-    "harga": 1800000,
-    "jumlah": 1,
-    "deskripsi": "• Color: Black\n• Material: Leather + Chain strap (unadjustable & detachable)\n• Defect",
-    "foto": [
-      "images/produk/p69-1.jpg",
-      "images/produk/p69-2.jpg",
-      "images/produk/p69-3.jpg",
-      "images/produk/p69-4.jpg",
-      "images/produk/p69-5.jpg",
-      "images/produk/p69-6.jpg"
     ]
   },
   {
