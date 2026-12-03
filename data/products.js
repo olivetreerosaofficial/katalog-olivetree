@@ -1483,5 +1483,21 @@ window.PRODUCTS = [
       "images/produk/p127-8.jpg",
       "images/produk/p127-9.jpg"
     ]
+  },
+  {
+    "nama": "Salvatore Ferragamo Enny Lace D’Orsay Shoes",
+    "kategori": "Shoes",
+    "harga": 6250000,
+    "jumlah": 1,
+    "deskripsi": "Salvatore Ferragamo Enny Lace D’Orsay Shoes\n\n• Brand: Salvatore Ferragamo\n• Model: Enny Lace D’Orsay\n• Size: US 8",
+    "foto": [
+      "images/produk/p128-1.jpg",
+      "images/produk/p128-2.jpg",
+      "images/produk/p128-3.jpg",
+      "images/produk/p128-4.jpg",
+      "images/produk/p128-5.jpg",
+      "images/produk/p128-6.jpg",
+      "images/produk/p128-7.jpg"
+    ]
   }
 ];
