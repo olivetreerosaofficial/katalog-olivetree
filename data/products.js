@@ -1465,5 +1465,23 @@ window.PRODUCTS = [
       "images/produk/p126-6.jpg",
       "images/produk/p126-7.jpg"
     ]
+  },
+  {
+    "nama": "FENDI Mini 2Jours Pouch Vitello Dolce Fox Fur Monster Eyes Navy (2015)",
+    "kategori": "Bag",
+    "harga": 12500000,
+    "jumlah": 1,
+    "deskripsi": "The FENDI Mini 2Jours Pouch – Vitello Dolce Fox Fur Monster Eyes, Navy (2015)\n\n• Year: 2015\n• Material: Calfskin leather with fox fur detailing\n• Color: Navy\n• Dimensions: 24.1 × 16.5 × 7 cm\n• Strap drop: Approx. 55.9 cm",
+    "foto": [
+      "images/produk/p127-1.jpg",
+      "images/produk/p127-2.jpg",
+      "images/produk/p127-3.jpg",
+      "images/produk/p127-4.jpg",
+      "images/produk/p127-5.jpg",
+      "images/produk/p127-6.jpg",
+      "images/produk/p127-7.jpg",
+      "images/produk/p127-8.jpg",
+      "images/produk/p127-9.jpg"
+    ]
   }
 ];
