@@ -1449,5 +1449,21 @@ window.PRODUCTS = [
       "images/produk/p125-1.jpg",
       "images/produk/p125-2.jpg"
     ]
+  },
+  {
+    "nama": "Sam Edelman Gracie Thong Sandals Neon Coral",
+    "kategori": "Sandal",
+    "harga": 500000,
+    "jumlah": 1,
+    "deskripsi": "Sam Edelman Gracie Thong Sandals\n\n• Brand: Sam Edelman\n• Model: Gracie Thong Sandals\n• Color: Neon Coral\n• Size: US 6M | EU 36 | UK 4\n• Foot Length: Approx. 23 cm\n• Defect item",
+    "foto": [
+      "images/produk/p126-1.jpg",
+      "images/produk/p126-2.jpg",
+      "images/produk/p126-3.jpg",
+      "images/produk/p126-4.jpg",
+      "images/produk/p126-5.jpg",
+      "images/produk/p126-6.jpg",
+      "images/produk/p126-7.jpg"
+    ]
   }
 ];
