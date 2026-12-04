@@ -5,7 +5,17 @@
 window.TOKO = {
   nama: "Olive Tree",
   instagram: "olivetree_rosa",   // tanpa @. Kosongkan ("") untuk menyembunyikan tombol Beli
-  urutanKategori: []             // opsional, mis. ["Shoes", "Bag"]
+  urutanKategori: [],            // opsional, mis. ["Shoes", "Bag"]
+
+  // ---- SALE / DISKON ----
+  // Cara pakai: di produk yang mau didiskon, tambahkan baris  "hargaSale": 1500000,
+  // (harga setelah diskon). "harga" tetap harga normal, nanti tampil dicoret.
+  sale: {
+    aktif: true,                 // true = harga sale & row sale tampil. false = semua kembali harga normal
+    judul: "End Year Sale",
+    subjudul: "Diskon spesial akhir tahun, stok terbatas!",
+    sampai: "2026-12-31"         // opsional, format TAHUN-BULAN-TANGGAL. Lewat tanggal ini sale berhenti otomatis
+  }
 };
 
 window.PRODUCTS = [
@@ -1488,6 +1498,7 @@ window.PRODUCTS = [
     "nama": "Salvatore Ferragamo Enny Lace D’Orsay Shoes",
     "kategori": "Shoes",
     "harga": 6250000,
+    "hargaSale": 5900000,
     "jumlah": 1,
     "deskripsi": "Salvatore Ferragamo Enny Lace D’Orsay Shoes\n\n• Brand: Salvatore Ferragamo\n• Model: Enny Lace D’Orsay\n• Size: US 8",
     "foto": [

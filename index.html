@@ -35,6 +35,19 @@
       <button type="button" class="search-clear" id="search-clear" aria-label="Hapus pencarian" hidden>&times;</button>
     </div>
     <div class="search-info" id="search-info" aria-live="polite" hidden></div>
+
+    <!-- Row khusus sale: muncul otomatis kalau sale aktif (atur di data/products.js) -->
+    <section class="sale-section" id="sale-section" aria-labelledby="sale-judul" hidden>
+      <div class="sale-head">
+        <div>
+          <span class="sale-label">Sale</span>
+          <h2 class="sale-judul" id="sale-judul"></h2>
+          <p class="sale-sub" id="sale-sub"></p>
+        </div>
+        <div class="sale-sampai" id="sale-sampai"></div>
+      </div>
+      <div class="sale-row" id="sale-row"></div>
+    </section>
     <div class="grid" id="grid-produk"></div>
     <div class="empty-state" id="empty-state" hidden></div>
   </main>

@@ -19,6 +19,7 @@
   --text-soft: #5A6040;      /* teks sekunder: deskripsi, stok */
   --text-faint: #858B68;     /* teks tersier: SKU, tombol close */
   --surface: var(--olive-100); /* background gambar kosong */
+  --sale: #B23A2B;             /* warna harga sale & badge diskon */
 }
 
 * { box-sizing: border-box; }
@@ -232,6 +233,105 @@ img { max-width: 100%; }
   font-size: 0.85rem;
   color: var(--text-soft);
   margin-top: 12px;
+}
+
+/* ---- Sale ---- */
+.sale-section {
+  margin-top: 28px;
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-top: 4px solid var(--sale);
+  border-radius: 14px;
+  padding: 20px 20px 22px;
+}
+
+.sale-head {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.sale-label {
+  display: inline-block;
+  background: var(--sale);
+  color: #fff;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  padding: 3px 10px;
+  border-radius: 999px;
+}
+
+.sale-judul {
+  margin: 8px 0 2px;
+  font-size: 1.4rem;
+  color: var(--dark);
+}
+
+.sale-sub {
+  margin: 0;
+  font-size: 0.88rem;
+  color: var(--text-soft);
+}
+
+.sale-sub:empty { display: none; }
+
+.sale-sampai {
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--sale);
+  white-space: nowrap;
+}
+
+/* Kartu sale berjajar ke samping, bisa di-scroll/geser */
+.sale-row {
+  display: flex;
+  gap: 16px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  padding-bottom: 6px;
+  -webkit-overflow-scrolling: touch;
+}
+
+.sale-row .card {
+  flex: 0 0 200px;
+  scroll-snap-align: start;
+}
+
+.harga.ada-diskon {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  column-gap: 8px;
+}
+
+.harga-sale {
+  color: var(--sale);
+}
+
+.harga-coret {
+  color: var(--text-faint);
+  font-weight: 400;
+  font-size: 0.85em;
+  text-decoration: line-through;
+}
+
+.card { position: relative; }
+
+.badge-diskon {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  background: var(--sale);
+  color: #fff;
+  font-size: 0.78rem;
+  font-weight: 700;
+  padding: 4px 9px;
+  border-radius: 999px;
+  z-index: 1;
 }
 
 /* ---- Grid & kartu produk ---- */
@@ -482,6 +582,30 @@ img { max-width: 100%; }
 
   .hamburger-btn {
     display: flex;
+  }
+
+  .sale-section {
+    margin-left: -8px;
+    margin-right: -8px;
+    padding: 16px 12px 18px;
+  }
+
+  .sale-head {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 4px;
+  }
+
+  .sale-judul {
+    font-size: 1.2rem;
+  }
+
+  .sale-row {
+    gap: 12px;
+  }
+
+  .sale-row .card {
+    flex-basis: 150px;
   }
 
   .kategori-nav {

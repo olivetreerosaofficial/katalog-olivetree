@@ -10,6 +10,14 @@ Buka `data/products.js`, ubah/tambah blok produk (jangan lupa koma antar produk)
 Foto taruh di folder `images/produk/`, lalu tulis path-nya di `foto`.
 Tips: lebar foto ~1000px, ukuran <300KB supaya cepat dibuka.
 
+## Sale / diskon
+1. Di produk yang mau didiskon, tambahkan `"hargaSale": 1500000,` (harga setelah diskon).
+   `harga` tetap harga normal, nanti tampil dicoret dengan badge persen diskon.
+2. Di bagian `sale` (atas file `data/products.js`) ubah `aktif: true`.
+   Judul row (mis. "End Year Sale"), subjudul, dan tanggal berakhir (`sampai`) bisa diganti.
+3. Row sale muncul di halaman utama. Lewat tanggal `sampai`, atau `aktif: false`,
+   semua harga otomatis kembali normal dan row sale hilang.
+
 ## Publish (di akun GitHub-mu sendiri)
 1. Buat repo baru di akunmu, mis. `katalog`.
 2. Add file -> Upload files: upload semua isi folder ini (termasuk `.nojekyll`), Commit.

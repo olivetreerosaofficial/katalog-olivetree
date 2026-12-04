@@ -16,6 +16,8 @@
   var searchInput = $('search-input');
   var searchClear = $('search-clear');
   var searchInfo = $('search-info');
+  var saleSection = $('sale-section');
+  var adaRowSale = false;
   var kartuList = [];
   var kategoriAktif = 'all';
   var kataKunci = '';
@@ -36,6 +38,48 @@
 
   function adaHarga(p) {
     return Number(p.harga) > 0;
+  }
+
+  // ---------- Sale / diskon ----------
+  var SALE = TOKO.sale || {};
+
+  function tanggalAkhirSale() {
+    if (!SALE.sampai) return null;
+    var d = new Date(String(SALE.sampai) + 'T23:59:59');
+    return isNaN(d.getTime()) ? null : d;
+  }
+
+  function saleAktif() {
+    if (!SALE.aktif) return false;
+    var akhir = tanggalAkhirSale();
+    return !akhir || Date.now() <= akhir.getTime();
+  }
+
+  function adaDiskon(p) {
+    var s = Number(p.hargaSale);
+    return saleAktif() && adaHarga(p) && s > 0 && s < Number(p.harga);
+  }
+
+  function hargaAkhir(p) {
+    return adaDiskon(p) ? Number(p.hargaSale) : Number(p.harga);
+  }
+
+  function persenDiskon(p) {
+    return Math.round((1 - Number(p.hargaSale) / Number(p.harga)) * 100);
+  }
+
+  // Isi elemen harga: harga normal, atau harga coret + harga sale
+  function isiHarga(wadah, p) {
+    wadah.textContent = '';
+    if (!adaHarga(p)) return;
+    if (adaDiskon(p)) {
+      wadah.classList.add('ada-diskon');
+      wadah.appendChild(el('span', 'harga-sale', rupiah(p.hargaSale)));
+      wadah.appendChild(el('span', 'harga-coret', rupiah(p.harga)));
+    } else {
+      wadah.classList.remove('ada-diskon');
+      wadah.textContent = rupiah(p.harga);
+    }
   }
 
   function daftarFoto(p) {
@@ -61,7 +105,9 @@
   }
 
   function teksPencarian(p) {
-    return normalisasi([p.nama, p.kategori, p.sku, p.deskripsi].join(' '));
+    var bagian = [p.nama, p.kategori, p.sku, p.deskripsi];
+    if (adaDiskon(p)) bagian.push('sale diskon');
+    return normalisasi(bagian.join(' '));
   }
 
   function tampilkanPesan(teks) {
@@ -101,10 +147,18 @@
       kartu.appendChild(el('div', 'no-image', 'Tidak ada gambar'));
     }
 
+    if (adaDiskon(p)) {
+      kartu.appendChild(el('span', 'badge-diskon', '-' + persenDiskon(p) + '%'));
+    }
+
     var body = el('div', 'card-body');
     if (p.sku) body.appendChild(el('div', 'sku-label', p.sku));
     body.appendChild(el('h3', null, p.nama));
-    if (adaHarga(p)) body.appendChild(el('div', 'harga', rupiah(p.harga)));
+    if (adaHarga(p)) {
+      var harga = el('div', 'harga');
+      isiHarga(harga, p);
+      body.appendChild(harga);
+    }
     kartu.appendChild(body);
 
     kartu.addEventListener('click', function () { bukaModal(p, kartu); });
@@ -176,6 +230,9 @@
     });
 
     var q = kataKunci.trim();
+    // Row sale hanya tampil di halaman utama (ALL PRODUCTS, tanpa pencarian)
+    if (adaRowSale) saleSection.hidden = !!q || kategoriAktif !== 'all';
+
     if (q) {
       searchInfo.textContent = tampil + ' produk ditemukan untuk "' + q + '"' +
         (kategoriAktif !== 'all' ? ' di kategori ' + kategoriAktif.toUpperCase() : '');
@@ -262,7 +319,7 @@
 
     $('modal-sku').textContent = p.sku ? 'SKU: ' + p.sku : '';
     $('modal-nama').textContent = p.nama || '';
-    $('modal-harga').textContent = adaHarga(p) ? rupiah(p.harga) : '';
+    isiHarga($('modal-harga'), p);
     $('modal-deskripsi').textContent = p.deskripsi || '';
     $('modal-stok').textContent = stok === null ? '' : (stok > 0 ? 'Stok: ' + stok : 'Stok habis');
 
@@ -296,7 +353,11 @@
   function pesanBeli(p) {
     var baris = ['Halo kak, saya ingin membeli:', 'Produk: ' + p.nama];
     if (p.sku) baris.push('SKU: ' + p.sku);
-    if (adaHarga(p)) baris.push('Harga: ' + rupiah(p.harga));
+    if (adaDiskon(p)) {
+      baris.push('Harga sale: ' + rupiah(p.hargaSale) + ' (normal ' + rupiah(p.harga) + ')');
+    } else if (adaHarga(p)) {
+      baris.push('Harga: ' + rupiah(p.harga));
+    }
     baris.push('', 'Apakah masih tersedia? Terima kasih 🙏');
     return baris.join('\n');
   }
@@ -345,8 +406,27 @@
     });
   });
 
+  // ---------- Row sale ----------
+  function bangunRowSale() {
+    var produkSale = PRODUCTS.filter(adaDiskon);
+    if (!produkSale.length) return;
+
+    $('sale-judul').textContent = SALE.judul || 'Sale';
+    $('sale-sub').textContent = SALE.subjudul || '';
+    var akhir = tanggalAkhirSale();
+    $('sale-sampai').textContent = akhir
+      ? 's/d ' + akhir.toLocaleDateString('id-ID', { day: 'numeric', month: 'long', year: 'numeric' })
+      : '';
+
+    var row = $('sale-row');
+    produkSale.forEach(function (p) { row.appendChild(buatKartu(p)); });
+    adaRowSale = true;
+    saleSection.hidden = false;
+  }
+
   // ---------- Mulai ----------
   bangunNav();
+  bangunRowSale();
   PRODUCTS.forEach(function (p) {
     var kartu = buatKartu(p);
     kartuList.push(kartu);
