@@ -1510,5 +1510,21 @@ window.PRODUCTS = [
       "images/produk/p128-6.jpg",
       "images/produk/p128-7.jpg"
     ]
+  },
+  {
+    "nama": "Tory Burch Rosalind Wedges Suede Black",
+    "kategori": "Shoes",
+    "harga": 1250000,
+    "jumlah": 1,
+    "deskripsi": "Tory Burch Rosalind Wedges Suede\n\n• Brand: Tory Burch\n• Model: Rosalind Wedges\n• Material: Soft suede\n• Color: Black\n• Size: US 8.5\n• Insole: approx. 25-25.5 cm\n• Small defect",
+    "foto": [
+      "images/produk/p129-1.jpg",
+      "images/produk/p129-2.jpg",
+      "images/produk/p129-3.jpg",
+      "images/produk/p129-4.jpg",
+      "images/produk/p129-5.jpg",
+      "images/produk/p129-6.jpg",
+      "images/produk/p129-7.jpg"
+    ]
   }
 ];
