@@ -1526,5 +1526,20 @@ window.PRODUCTS = [
       "images/produk/p129-6.jpg",
       "images/produk/p129-7.jpg"
     ]
+  },
+  {
+    "nama": "Tory Burch Blossom Espadrille Nappa Leather White",
+    "kategori": "Shoes",
+    "harga": 2500000,
+    "hargaSale": 1700000,
+    "jumlah": 1,
+    "deskripsi": "Tory Burch Blossom Espadrille – Nappa Leather\n\n• Brand: Tory Burch\n• Model: Blossom Espadrille\n• Style no: 36431\n• Material: Nappa leather upper, jute trim\n• Color: White\n• Size: US 6.5\n• Insole: approx. 23.5 cm\n• Condition: Brand new with box (old stock)\n• Note: Slight yellowish glue marks on the jute trim, does not affect wear",
+    "foto": [
+      "images/produk/p130-1.jpg",
+      "images/produk/p130-2.jpg",
+      "images/produk/p130-3.jpg",
+      "images/produk/p130-4.jpg",
+      "images/produk/p130-5.jpg"
+    ]
   }
 ];
