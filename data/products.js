@@ -22,7 +22,8 @@ window.PRODUCTS = [
   {
     "nama": "Michael Kors Lockpad Bracelet",
     "kategori": "Accessories",
-    "harga": 350000,
+    "harga": 750000,
+    "hargaSale": 300000,
     "jumlah": 2,
     "deskripsi": "Michael Kors Lockpad Bracelet \n\n- 100% Authentic\n- 100% New old series\n- Material: Leather \n- Ready Blue & Brown Color\n- dustbag \n- Magnetic Closure",
     "foto": [
@@ -44,7 +45,8 @@ window.PRODUCTS = [
   {
     "nama": "Sam Edelman Clara Mules Women Shoes",
     "kategori": "Shoes",
-    "harga": 350000,
+    "harga": 900000,
+    "hargaSale": 300000,
     "jumlah": 1,
     "deskripsi": "Sam Edelman Clara Mules Women Shoes \n\n✅ 100% original and authentic\n✅ Box\n✅ New old series\n✅ Ready Size 35 , Insole 22cm \n✅ Leather",
     "foto": [
@@ -58,7 +60,8 @@ window.PRODUCTS = [
   {
     "nama": "LC LGP Small Pouch",
     "kategori": "Bag",
-    "harga": 750000,
+    "harga": 860000,
+    "hargaSale": 750000,
     "jumlah": 3,
     "deskripsi": "Pouch can use for Men and Women 🔥\n\n✅ 100% Original and authentic \n✅ Tag \n✅ Color: White & Red \n✅ Condition: New \n✅ Made in France",
     "foto": [
@@ -78,7 +81,8 @@ window.PRODUCTS = [
   {
     "nama": "LGP Tote Brick Medium",
     "kategori": "Bag",
-    "harga": 2000000,
+    "harga": 2600000,
+    "hargaSale": 2000000,
     "jumlah": 3,
     "deskripsi": "LGP Tote Brick Medium\n\n✅ 100% Original and authentic \n✅ Tag \n✅ New old Series\n✅ Color: Red (M)",
     "foto": [
@@ -136,7 +140,8 @@ window.PRODUCTS = [
   {
     "nama": "Miu Miu Lace Up Wedges Women's Shoes",
     "kategori": "Shoes",
-    "harga": 1500000,
+    "harga": 3200000,
+    "hargaSale": 1500000,
     "jumlah": 1,
     "deskripsi": "✅ 100% original and authentic \n✅ Box\n✅ Color: Black\n✅ Size: 39\n✅ Small Defect",
     "foto": [
@@ -146,7 +151,8 @@ window.PRODUCTS = [
   {
     "nama": "SEAVEES - Trina Turk Monterey Sneaker",
     "kategori": "Shoes",
-    "harga": 200000,
+    "harga": 600000,
+    "hargaSale": 200000,
     "jumlah": 1,
     "deskripsi": "- Size: 41.5\n- 100% Original\n- New old series",
     "foto": [
@@ -173,7 +179,8 @@ window.PRODUCTS = [
   {
     "nama": "LC LGP BUMBAG WHITE & RED",
     "kategori": "Bag",
-    "harga": 2650000,
+    "harga": 3000000,
+    "hargaSale": 2500000,
     "jumlah": 3,
     "deskripsi": "• ori 100%\n• plastic bag\n• red (2pcs) and white (1pcs)\n• strap adjustable",
     "foto": [
@@ -187,7 +194,8 @@ window.PRODUCTS = [
   {
     "nama": "FURLA - MINI METROPOLIS GLITTER",
     "kategori": "Bag",
-    "harga": 1600000,
+    "harga": 2185000,
+    "hargaSale": 1500000,
     "jumlah": 1,
     "deskripsi": "new old series\n✅ 98% good condition\n✅ original & authentic 100%\n✅ dustbag\n✅ crossbodybag\n✅ Furla mini metropolis, luxury bag made in france",
     "foto": [
@@ -200,7 +208,8 @@ window.PRODUCTS = [
   {
     "nama": "MK Jet Set Travel Lanyard",
     "kategori": "Accessories",
-    "harga": 900000,
+    "harga": 1100000,
+    "hargaSale": 800000,
     "jumlah": 4,
     "deskripsi": "• Brand: MK\n• Model: Jet Set Travel Lanyard\n• Material: Genuine Leather (Kulit Asli)\n• Condition: NEW & mulus\n• Kelengkapan: With tag\n• Authenticity: 100% Ori Authentic",
     "foto": [
@@ -214,7 +223,8 @@ window.PRODUCTS = [
   {
     "nama": "Madden Girl Lexxx Taupe Fab",
     "kategori": "Shoes",
-    "harga": 350000,
+    "harga": 805000,
+    "hargaSale": 300000,
     "jumlah": 1,
     "deskripsi": "• original & authentic 100%\n• New old series\n• small defect \n• 99% good condition\n• Size 6US only\n• tinggi 10 cm",
     "foto": [
@@ -280,7 +290,8 @@ window.PRODUCTS = [
   {
     "nama": "Kenzo Paris Bumbag Salmon",
     "kategori": "Bag",
-    "harga": 2150000,
+    "harga": 2600000,
+    "hargaSale": 2000000,
     "jumlah": 1,
     "deskripsi": "Kenzo Paris Bumbag Salmon\n✅ 100% Original & Authentic\n✅ Tag",
     "foto": [
@@ -303,7 +314,8 @@ window.PRODUCTS = [
   {
     "nama": "Schutz / Cady Lee Single Band Heels",
     "kategori": "Shoes",
-    "harga": 600000,
+    "harga": 1600000,
+    "hargaSale": 600000,
     "jumlah": 1,
     "deskripsi": "Schutz / Cady Lee Single Band Heels\n✅ 100% original and authentic\n✅ READY STOCK\n✅ Color: Black\n✅ Size: 6\n✅ Heels: 9 Cm",
     "foto": [
@@ -313,7 +325,8 @@ window.PRODUCTS = [
   {
     "nama": "Stella McCartney Hackney Star",
     "kategori": "Bag",
-    "harga": 3100000,
+    "harga": 7900000,
+    "hargaSale": 3000000,
     "jumlah": 2,
     "deskripsi": "✅ 100% Original and authentic\n✅ Tag & Box\n✅ Condition: New Old Series\n✅ Ready Size: 38 & 37.5",
     "foto": [
@@ -326,7 +339,8 @@ window.PRODUCTS = [
   {
     "nama": "VINCE WESTPORT PLATFORM SANDAL",
     "kategori": "Sandal",
-    "harga": 520000,
+    "harga": 1600000,
+    "hargaSale": 500000,
     "jumlah": 1,
     "deskripsi": "VINCE WESTPORT PLATFORM SANDAL\n✅ 100% original and authentic\n✅ READY STOCK\n✅ Color: Black\n✅ Size: 9.5 US",
     "foto": [
@@ -338,7 +352,8 @@ window.PRODUCTS = [
   {
     "nama": "SEASON 3 BOOT - SIENNA NYLON",
     "kategori": "Shoes",
-    "harga": 650000,
+    "harga": 2600000,
+    "hargaSale": 600000,
     "jumlah": 2,
     "deskripsi": "• Rock (Nude) size 35\n• Burnt (Orange) size 35 & 36\n• Defect",
     "foto": [
@@ -363,7 +378,8 @@ window.PRODUCTS = [
   {
     "nama": "MICHAEL KORS Keaton Stripe Sneakers Glitter Chain Mesh",
     "kategori": "Shoes",
-    "harga": 500000,
+    "harga": 1000000,
+    "hargaSale": 500000,
     "jumlah": 2,
     "deskripsi": "MICHAEL KORS Keaton Stripe Sneakers Glitter Chain Mesh\n✅ 100% original and authentic\n✅ Box\n✅ READY STOCK\n✅ Color: Black silver glitter\n✅ Size: 35 & 35.5",
     "foto": [
@@ -377,7 +393,8 @@ window.PRODUCTS = [
   {
     "nama": "MICHAEL KORS Finch Lace Ups Canvas",
     "kategori": "Shoes",
-    "harga": 600000,
+    "harga": 1350000,
+    "hargaSale": 600000,
     "jumlah": 0,
     "deskripsi": "✅ 100% original and authentic\n✅ Box\n✅ Ready Cream 35.5 & 36\n✅ Small Defect",
     "foto": [
@@ -410,7 +427,8 @@ window.PRODUCTS = [
   {
     "nama": "CHIARA FERRAGNI STAR GLITTER - GREY Women's Sneakers",
     "kategori": "Shoes",
-    "harga": 950000,
+    "harga": 3000000,
+    "hargaSale": 900000,
     "jumlah": 1,
     "deskripsi": "CHIARA FERRAGNI STAR GLITTER - GREY Women's Sneakers ✨\n✅ 100% original and authentic\n✅ READY STOCK\n✅ Color: Grey\n✅ Size: 37",
     "foto": [
@@ -554,7 +572,8 @@ window.PRODUCTS = [
   {
     "nama": "DIOR Fusion Women’s Shoes",
     "kategori": "Shoes",
-    "harga": 5800000,
+    "harga": 7500000,
+    "hargaSale": 5500000,
     "jumlah": 3,
     "deskripsi": "✅ 100% Original & Authentic \n✅ Color: Black and White\n✅ New Old Series\n✅ Ready Black size 36 (1pcs), 35.5 (1pcs)\n✅ Ready White size 35 (1pcs)",
     "foto": [
@@ -591,7 +610,8 @@ window.PRODUCTS = [
   {
     "nama": "Karl Lagerfeld K/ Essential JKRD SM Bowling",
     "kategori": "Bag",
-    "harga": 2900000,
+    "harga": 4800000,
+    "hargaSale": 1000000,
     "jumlah": 2,
     "deskripsi": "✅ 100% Original\n✅ 100% Authentic\n✅ Label & Dustbag & tag\n✅ Ready Mock Orange & Blue\n✅ Material: cotton, poliuretan, polyester\n• Can be a handle or cross bag that closed with zipper\n• Detachable strap\n• Detailed with Jacquard pattern\n• Embossed brand logo on side",
     "foto": [
@@ -607,7 +627,8 @@ window.PRODUCTS = [
   {
     "nama": "Chiara Ferragni Range O - Eye Star Logo Women's Wallet",
     "kategori": "Bag",
-    "harga": 1500000,
+    "harga": 2500000,
+    "hargaSale": 1500000,
     "jumlah": 2,
     "deskripsi": "✅ Color: Black & Pink\n✅ Material: PATENT PU LEATHER\n✅ Size: 11 x 5 x 20 cm \n• Embroidered details on the front\n• Closure with zip\n• Removable shoulder strap in logoed metal mesh with non-slip shoulder strap\n• Back pocket closed with snap button, ideal for storing a smartphone. \n• The inside of this mini bag is light blue and has pockets for cards and documents and a large zipped coin pocket",
     "foto": [
@@ -623,7 +644,8 @@ window.PRODUCTS = [
   {
     "nama": "Y3 CROSS LANE RUN SHOES",
     "kategori": "Shoes",
-    "harga": 600000,
+    "harga": 1600000,
+    "hargaSale": 600000,
     "jumlah": 2,
     "deskripsi": "✅ Box\n✅ Black\n✅ Defect Item",
     "foto": [
@@ -635,7 +657,8 @@ window.PRODUCTS = [
   {
     "nama": "Karl Lagerfeld Ikonik 2.0 Mono PC POC",
     "kategori": "Bag",
-    "harga": 1800000,
+    "harga": 2675000,
+    "hargaSale": 1800000,
     "jumlah": 2,
     "deskripsi": "✅ Label & Dustbag & tag\n✅ Ready Mock Orange & Black\n✅ Outside Polyurethane 100%\n• Dimensions: 21 cm x 5cm x 13cm\n• Weight: approx. 255 g\n• 1 cordon: approx. 75 cm\n• shoulder bag is closed with zipper\n• In the main subject 1 slide-in compartment\n• Equipped with reinforced floor\n• Owns spacious main compartment",
     "foto": [
@@ -648,7 +671,8 @@ window.PRODUCTS = [
   {
     "nama": "MARC JACOBS Snapshots Women's Bag",
     "kategori": "Bag",
-    "harga": 1900000,
+    "harga": 4800000,
+    "hargaSale": 1900000,
     "jumlah": 2,
     "deskripsi": "✅ Dust Bag\n• Ready Color: Red & Blue\n• Size: 18 x 6.6 x 11 cm\n• Material: Leather",
     "foto": [
@@ -694,7 +718,8 @@ window.PRODUCTS = [
   {
     "nama": "Michael Kors Gabby Small Black & Cream Women's Bag",
     "kategori": "Bag",
-    "harga": 1600000,
+    "harga": 2100000,
+    "hargaSale": 1600000,
     "jumlah": 2,
     "deskripsi": "•Ready Color: Black & Cream\n• Material: Leather\n• Strap for shoulder + crossbody bag style\n• Adjustable + Undetachable strap",
     "foto": [
@@ -705,7 +730,8 @@ window.PRODUCTS = [
   {
     "nama": "Karl Lagerfeld K/kushion Pochett Black Shoulder Bag",
     "kategori": "Bag",
-    "harga": 2100000,
+    "harga": 2500000,
+    "hargaSale": 2000000,
     "jumlah": 2,
     "deskripsi": "✅ tag & dustbag",
     "foto": [
@@ -740,7 +766,8 @@ window.PRODUCTS = [
   {
     "nama": "Karl Lagerfeld Knotted Medium SB Bag",
     "kategori": "Bag",
-    "harga": 3000000,
+    "harga": 4800000,
+    "hargaSale": 3000000,
     "jumlah": 1,
     "deskripsi": "• Material: 65% Recycled Leather 16% Polyester 19% Polyurethane \n• Size: 41 x 9 x 30 cm\n• Blue logo KL \n• dustbag and tag",
     "foto": [
@@ -752,7 +779,8 @@ window.PRODUCTS = [
   {
     "nama": "Karl Lagerfeld Ikonik Black Vanity Bag With Long Strap",
     "kategori": "Bag",
-    "harga": 2500000,
+    "harga": 3400000,
+    "hargaSale": 2500000,
     "jumlah": 1,
     "deskripsi": "• Color: Black \n• Material: Leather \n• Lining: Textile \n• Size: 24 x 8,8 x 15 cm \n• Handle: 8cm \n• Fastening with zip \n• Pattern is printed\n• Detail with to way zipper \n• Grip is extra strong",
     "foto": [
@@ -777,7 +805,8 @@ window.PRODUCTS = [
   {
     "nama": "JEFFREY CAMPBELL CHARLIN MULES",
     "kategori": "Shoes",
-    "harga": 300000,
+    "harga": 1000000,
+    "hargaSale": 300000,
     "jumlah": 1,
     "deskripsi": "• Color: Blue\n• Defect\n• Ready size 8",
     "foto": [
@@ -789,7 +818,8 @@ window.PRODUCTS = [
   {
     "nama": "Bufalo LONDON CHAILO SNEAKERS",
     "kategori": "Shoes",
-    "harga": 300000,
+    "harga": 1600000,
+    "hargaSale": 300000,
     "jumlah": 1,
     "deskripsi": "• Color: Off White with Dark Brown\n• Size 37\n•  Defect",
     "foto": [
@@ -826,7 +856,8 @@ window.PRODUCTS = [
   {
     "nama": "Tory Burch Double T Leather Sport Slide",
     "kategori": "Sandal",
-    "harga": 2000000,
+    "harga": 2600000,
+    "hargaSale": 2000000,
     "jumlah": 1,
     "deskripsi": "✅ tag & dust bag \n✅Color: Caribbean Mist \n✅Size: 6.5 US\n✅Material: Rubber (outsole)",
     "foto": [
@@ -841,7 +872,8 @@ window.PRODUCTS = [
   {
     "nama": "Tory Burch Eleanor Jelly Slides in Petunia",
     "kategori": "Sandal",
-    "harga": 2000000,
+    "harga": 2600000,
+    "hargaSale": 2000000,
     "jumlah": 1,
     "deskripsi": "✅ tag & dust bag \n✅Color: Petunia 600\n✅Size: 8 US\n✅Material: Polyurethane 100%",
     "foto": [
@@ -854,7 +886,8 @@ window.PRODUCTS = [
   {
     "nama": "MARC JACOBS Snapshots Silver Multi",
     "kategori": "Bag",
-    "harga": 1900000,
+    "harga": 4800000,
+    "hargaSale": 1900000,
     "jumlah": 1,
     "deskripsi": "• Color: Silver Multi\n• Size: 18 x 6.6 x 11 cm\n• Material: Leather",
     "foto": [
@@ -894,7 +927,8 @@ window.PRODUCTS = [
   {
     "nama": "Michael Kors Wilma Large",
     "kategori": "Bag",
-    "harga": 2000000,
+    "harga": 2500000,
+    "hargaSale": 2000000,
     "jumlah": 1,
     "deskripsi": "• Color: Black\n• Material: Leather\n•  Gold-tone hardware\n• Size 36x21x10 cm\n•  Handle drop: 28cm\n•  Interior details: back zip pocket, front slip pocket\n•  Lining: 100% polyester\n•  Zip fastening",
     "foto": [
@@ -907,7 +941,8 @@ window.PRODUCTS = [
   {
     "nama": "LABUBU DRUNK IN SEA IPHONE 15 PRO CASING PLUS LANYARD",
     "kategori": "Pop Mart",
-    "harga": 400000,
+    "harga": 545000,
+    "hargaSale": 350000,
     "jumlah": 1,
     "deskripsi": "✅ 100% original & authentic\n✅ Sealed\n✅ Dari Pop Mart KL",
     "foto": [
@@ -941,7 +976,8 @@ window.PRODUCTS = [
   {
     "nama": "MARGESHERWOOD ZIPPER SMALL WASHED BROWN",
     "kategori": "Bag",
-    "harga": 2700000,
+    "harga": 3400000,
+    "hargaSale": 2700000,
     "jumlah": 1,
     "deskripsi": "✅ Dust bag and paper bag \n· Handy strap body 1 + Shoulder strap 1\n· 90s-inspired silhouettes rectangle shape mini bag\n· detachable long strap\n· Marge sherwood logo in front of body\n· YKK zipper closure\n· Marge sherwood logo lining\n· Dust bag included",
     "foto": [
@@ -962,7 +998,8 @@ window.PRODUCTS = [
   {
     "nama": "Yosi Samra | Newton Block Heel Pumps",
     "kategori": "Shoes",
-    "harga": 400000,
+    "harga": 770000,
+    "hargaSale": 400000,
     "jumlah": 1,
     "deskripsi": "• Height 5cm\n• Size 6\n• Black Nappa & Patent Leather",
     "foto": [
@@ -972,7 +1009,8 @@ window.PRODUCTS = [
   {
     "nama": "Michael Kors Wilma Leather Shoulder Bag",
     "kategori": "Bag",
-    "harga": 1700000,
+    "harga": 2100000,
+    "hargaSale": 1700000,
     "jumlah": 1,
     "deskripsi": "• Color: Cream\n• High-quality texture consisting of napa leather in beige provides an enduring character\n• Inner material consists of practical, taupe colored textile with designer logo\n• Stylish look, thanks to gold colored metal detailing\n• Detachable and adjustable shoulder strap made from robust leather for good grip as well as a flexible and individualized fit (approx. 26 cm to 36 cm)\n• Fastened via tough zipper\n• Flexible and uncomplicated item storage is provided by one main pocket\n• One further inner pocket ensures order and separate protection\n• Dimensions (W x H x D): 26.5 cm x 13.5 cm x 7 cm\n• Weight: 365 g",
     "foto": [
@@ -996,7 +1034,8 @@ window.PRODUCTS = [
   {
     "nama": "Karl Lagerfeld K/Style Boucle Tote Bag Black",
     "kategori": "Bag",
-    "harga": 2500000,
+    "harga": 3000000,
+    "hargaSale": 2400000,
     "jumlah": 1,
     "deskripsi": "✅ 100% ori & authentic\n✅ tag & dustbag",
     "foto": [
@@ -1009,7 +1048,8 @@ window.PRODUCTS = [
   {
     "nama": "Coach Slim Accordion Zip Wallet Horse Carriage New York",
     "kategori": "Wallet",
-    "harga": 950000,
+    "harga": 850000,
+    "hargaSale": 400000,
     "jumlah": 2,
     "deskripsi": "✅ Tag\n• Color: Black Grey\n• Material: Printed Coated Canvas\n• 20 (P) x 2 (L) x 8.8 (T) cm",
     "foto": [
@@ -1021,7 +1061,8 @@ window.PRODUCTS = [
   {
     "nama": "LABUBU DRUNK IN SEA TUMBLER",
     "kategori": "Pop Mart",
-    "harga": 400000,
+    "harga": 500000,
+    "hargaSale": 350000,
     "jumlah": 1,
     "deskripsi": "✅ Sealed\n✅ Asal POP MART KL original bisa scan dan cek nomor barcode",
     "foto": [
@@ -1033,7 +1074,8 @@ window.PRODUCTS = [
   {
     "nama": "Manu Attelier XX Mini Cylinder Shoulder Bag",
     "kategori": "Bag",
-    "harga": 3000000,
+    "harga": 4800000,
+    "hargaSale": 3000000,
     "jumlah": 1,
     "deskripsi": "• Red bole Soft Calf Leather\n• Beige lining\n• Removable Gold Chunky Chain Strap\n• Removable Red bole Leather Strap\n• Dimensions: 24 cm W x 9 cm H\n• Made in Türkiye",
     "foto": [
@@ -1059,7 +1101,8 @@ window.PRODUCTS = [
   {
     "nama": "Bufalo London Colby Sneakers Beige Green",
     "kategori": "Shoes",
-    "harga": 900000,
+    "harga": 1600000,
+    "hargaSale": 900000,
     "jumlah": 1,
     "deskripsi": "• Color: Green Beige\n• Size 41\n• Dust Bag + Box\n• small defect",
     "foto": [
@@ -1106,7 +1149,8 @@ window.PRODUCTS = [
   {
     "nama": "Vince Wilden Platform Slip On",
     "kategori": "Shoes",
-    "harga": 900000,
+    "harga": 1600000,
+    "hargaSale": 900000,
     "jumlah": 1,
     "deskripsi": "• Color: Grey\n• Size: 10",
     "foto": [
@@ -1117,7 +1161,8 @@ window.PRODUCTS = [
   {
     "nama": "Steve Madden Jude Block Heels Booties Suede",
     "kategori": "Shoes",
-    "harga": 500000,
+    "harga": 1400000,
+    "hargaSale": 500000,
     "jumlah": 1,
     "deskripsi": "• Size 7 \n• Material Suede \n• Heels 7 cm\n• Color Mauve",
     "foto": [
@@ -1129,7 +1174,8 @@ window.PRODUCTS = [
   {
     "nama": "MLB Monogram Mini Crossbag NY Yankees",
     "kategori": "Bag",
-    "harga": 1000000,
+    "harga": 1500000,
+    "hargaSale": 1000000,
     "jumlah": 1,
     "deskripsi": "- Color: Off White\n- Size: 18 x 5.5 x 11.5 cm\n- Material: Polyester",
     "foto": [
@@ -1142,7 +1188,8 @@ window.PRODUCTS = [
   {
     "nama": "Tory Burch Bubble Jelly Slide",
     "kategori": "Sandal",
-    "harga": 1500000,
+    "harga": 2400000,
+    "hargaSale": 1500000,
     "jumlah": 0,
     "deskripsi": "- Color: Tory Red Deep Purple Light Cream\n- Size: 7 US\n- Lining: Rubber 100%\n- Sole: Rubber 100%\n- Outer: Thermoplastic Polyurethane (TPU) 100%",
     "foto": [
@@ -1167,7 +1214,8 @@ window.PRODUCTS = [
   {
     "nama": "Karl Lagerfeld - Skuare Embossed SM Tote",
     "kategori": "Bag",
-    "harga": 3000000,
+    "harga": 3700000,
+    "hargaSale": 3000000,
     "jumlah": 1,
     "deskripsi": "• Twin top handles and detachable shoulder strap \n• Interior slip pocket \n• Embossed KARL logo and detachable KL hanging charm \n• Magnetic flap closure \n• Size: 20 x 9 x 15 Cm \n• Material: 100% Polyurethane (outer)",
     "foto": [
@@ -1192,7 +1240,8 @@ window.PRODUCTS = [
   {
     "nama": "Karl Lagerfeld Ikonik 2.0 Mono CC Tote",
     "kategori": "Bag",
-    "harga": 3000000,
+    "harga": 4200000,
+    "hargaSale": 3000000,
     "jumlah": 1,
     "deskripsi": "• Zip-top closure\n• Twin top handles\n• All-over KARL Monogram and Ikonik Karl design\n• Ikonik Karl 2.0 hanging charm\n• Composition: 100% POLYURETHANE\n• Size: 35 x 16.5 x 29 CM",
     "foto": [
@@ -1375,7 +1424,8 @@ window.PRODUCTS = [
   {
     "nama": "The Tory Burch Penelope",
     "kategori": "Shoes",
-    "harga": 2000000,
+    "harga": 3000000,
+    "hargaSale": 2000000,
     "jumlah": 3,
     "deskripsi": "- heels feature an 8.5 cm \n- Ready sizes: US 6.5 | 7 | 7.5",
     "foto": [
@@ -1390,7 +1440,8 @@ window.PRODUCTS = [
   {
     "nama": "Kenzo K-Skate Sneakers",
     "kategori": "Shoes",
-    "harga": 1000000,
+    "harga": 2900000,
+    "hargaSale": 1000000,
     "jumlah": 1,
     "deskripsi": "- new old series\n- ready size 39",
     "foto": [
@@ -1401,7 +1452,8 @@ window.PRODUCTS = [
   {
     "nama": "Karl Lagerfeld K/Kushion Quilted Shoulder Bag",
     "kategori": "Bag",
-    "harga": 3200000,
+    "harga": 3900000,
+    "hargaSale": 3200000,
     "jumlah": 2,
     "deskripsi": "- Extra Large\n- Pastel Lilac\nThe showstopping K/Kushion shoulder bag returns in an extra-large silhouette and an intricately quilted texture. This generously-sized shoulder bag is made from soft yet durable technical leather and is adorned with a rock-chic chain and a KARL logo panel. DETAILS Zip-top closure Adjustable shoulder strap Chain detail Essential KARL logo tab at the front Composition: 100% Recycled POLYURETHANE Dimensions 41(L) x 14(D) x 25(H) in cm",
     "foto": [
@@ -1452,7 +1504,8 @@ window.PRODUCTS = [
   {
     "nama": "Tory Burch Mini Perry Mesh Tote",
     "kategori": "Bag",
-    "harga": 2700000,
+    "harga": 2800000,
+    "hargaSale": 1900000,
     "jumlah": 1,
     "deskripsi": "- Total length (H x W x D): 7.1 x 7.5 x 2.8 inches (18 x 1\n- Number of Pockets: 1 (0 exterior, 1 interior)\n- Weight: 7.1 oz (200 g)\n- Handle Length: 8.7 inches (22 cm)\n- Comes with a shoulder strap (total length 48.0 inches (1",
     "foto": [
@@ -1531,7 +1584,7 @@ window.PRODUCTS = [
     "nama": "Tory Burch Blossom Espadrille Nappa Leather White",
     "kategori": "Shoes",
     "harga": 2500000,
-    "hargaSale": 1700000,
+    "hargaSale": 900000,
     "jumlah": 1,
     "deskripsi": "Tory Burch Blossom Espadrille – Nappa Leather\n\n• Brand: Tory Burch\n• Model: Blossom Espadrille\n• Style no: 36431\n• Material: Nappa leather upper, jute trim\n• Color: White\n• Size: US 6.5\n• Insole: approx. 23.5 cm\n• Condition: Brand new with box (old stock)\n• Note: Slight yellowish glue marks on the jute trim, does not affect wear",
     "foto": [
