@@ -1541,5 +1541,22 @@ window.PRODUCTS = [
       "images/produk/p130-4.jpg",
       "images/produk/p130-5.jpg"
     ]
+  },
+  {
+    "nama": "Tory Burch Roselle Flat Espadrille Veg Nappa Ivory",
+    "kategori": "Shoes",
+    "harga": 2300000,
+    "hargaSale": 1300000,
+    "jumlah": 1,
+    "deskripsi": "Tory Burch Roselle Flat Espadrille – Veg Nappa\n\n• Brand: Tory Burch\n• Model: Roselle Flat Espadrille\n• Style no: 12168734\n• Material: Veg nappa leather upper, braided jute trim, rubber sole\n• Details: Perforated vamp, slim ankle strap with buckle closure\n• Color: Ivory\n• Size: US 6\n• Insole: approx. 23 cm\n• Retail price: USD 275\n• Condition: Brand new with box (old stock)\n• Note: Slight yellowish glue marks on the jute trim, does not affect wear",
+    "foto": [
+      "images/produk/p131-1.jpg",
+      "images/produk/p131-2.jpg",
+      "images/produk/p131-3.jpg",
+      "images/produk/p131-4.jpg",
+      "images/produk/p131-5.jpg",
+      "images/produk/p131-6.jpg",
+      "images/produk/p131-7.jpg"
+    ]
   }
 ];
