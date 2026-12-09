@@ -1558,5 +1558,23 @@ window.PRODUCTS = [
       "images/produk/p131-6.jpg",
       "images/produk/p131-7.jpg"
     ]
+  },
+  {
+    "nama": "Dolce & Gabbana London Sneakers DG Family Patches Rosa",
+    "kategori": "Shoes",
+    "harga": 11500000,
+    "hargaSale": 6500000,
+    "jumlah": 1,
+    "deskripsi": "Dolce & Gabbana London Sneakers – Nappa Calfskin with DG Family Patches\n\n• Brand: Dolce & Gabbana\n• Model: London Sneakers\n• Article: CK0028 AE375 80400\n• Material: 61% calfskin nappa, 29% polyester, 10% natural rubber\n• Details: DG Family patches\n• Color: Rosa (Pink)\n• Size: EU 39\n• Insole: approx. 25 cm\n• Condition: Brand new",
+    "foto": [
+      "images/produk/p132-1.jpg",
+      "images/produk/p132-2.jpg",
+      "images/produk/p132-3.jpg",
+      "images/produk/p132-4.jpg",
+      "images/produk/p132-5.jpg",
+      "images/produk/p132-6.jpg",
+      "images/produk/p132-7.jpg",
+      "images/produk/p132-8.jpg"
+    ]
   }
 ];
