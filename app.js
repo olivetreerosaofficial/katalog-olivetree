@@ -123,6 +123,9 @@
     return;
   }
 
+  // Produk yang sudah terjual diberi "arsip": true -> datanya disimpan tapi tidak ditampilkan
+  PRODUCTS = PRODUCTS.filter(function (p) { return !p.arsip; });
+
   // ---------- Kartu produk ----------
   function buatKartu(p) {
     var kartu = el('div', 'card clickable');

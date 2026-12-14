@@ -91,14 +91,12 @@ window.PRODUCTS = [
     ]
   },
   {
-    "nama": "MARGESHERWOOD - BESSETTE SHOULDER BAG",
+    "nama": "MARGESHERWOOD - BESSETTE SHOULDER BAG BLACK GLOSSY CRINKLE",
     "kategori": "Bag",
     "harga": 2700000,
-    "jumlah": 2,
-    "deskripsi": "MARGESHERWOOD - BESSETTE SHOULDER BAG\n\n✅ 100% ori & authentic\n✅ dustbag , tag , plastic ori, care instruction\n✅ made in korea\n✅ 27x12x5cm | strap 19cm\n✅ weight: 190-255gr",
+    "jumlah": 1,
+    "deskripsi": "MARGESHERWOOD - BESSETTE SHOULDER BAG\n\n✅ 100% ori & authentic\n✅ Color: Black Glossy Crinkle\n✅ dustbag , tag , plastic ori, care instruction\n✅ made in korea\n✅ 27x12x5cm | strap 19cm\n✅ weight: 190-255gr",
     "foto": [
-      "images/produk/p10-1.jpg",
-      "images/produk/p10-2.jpg",
       "images/produk/p10-3.jpg"
     ]
   },
@@ -1281,7 +1279,8 @@ window.PRODUCTS = [
     "nama": "Rebecca Minkoff 3 Stud Heavy Link",
     "kategori": "Accessories",
     "harga": 450000,
-    "jumlah": 1,
+    "jumlah": 0,
+    "arsip": true,
     "deskripsi": "• with tags \n• New old series\n• with dustbag\n• Small Defect (on closure)",
     "foto": [
       "images/produk/p106-1.jpg",

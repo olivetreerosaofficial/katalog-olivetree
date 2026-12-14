@@ -29,3 +29,5 @@ Catatan: akun GitHub gratis biasanya butuh repo **public** untuk Pages.
 ## Update
 Di GitHub, buka file -> ikon pensil -> edit -> Commit. Situs otomatis ter-update.
 Stok diubah manual di `jumlah`.
+Produk yang sudah terjual habis: tambahkan `"arsip": true,` supaya disembunyikan dari katalog
+(datanya tetap tersimpan, hapus baris itu untuk menampilkan lagi).
