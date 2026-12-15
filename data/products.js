@@ -1399,6 +1399,7 @@ window.PRODUCTS = [
     "nama": "Prada Metallic Wingtip Platform Brogues",
     "kategori": "Shoes",
     "harga": 4500000,
+    "hargaSale": 1850000,
     "jumlah": 1,
     "deskripsi": "- ready size 38.5 \n- small defect",
     "foto": [
@@ -1411,6 +1412,7 @@ window.PRODUCTS = [
     "nama": "Prada White/Green Brogue Leather Platform Wingtip Lace Up Derby",
     "kategori": "Shoes",
     "harga": 4500000,
+    "hargaSale": 1850000,
     "jumlah": 1,
     "deskripsi": "- Ready Size 38",
     "foto": [
