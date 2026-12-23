@@ -1415,7 +1415,7 @@ window.PRODUCTS = [
     "harga": 4500000,
     "hargaSale": 1850000,
     "jumlah": 1,
-    "deskripsi": "- Ready Size 38",
+    "deskripsi": "- Ready Size 38½",
     "foto": [
       "images/produk/p117-1.jpg",
       "images/produk/p117-2.jpg",
