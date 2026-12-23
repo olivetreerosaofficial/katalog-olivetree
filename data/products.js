@@ -1400,7 +1400,8 @@ window.PRODUCTS = [
     "kategori": "Shoes",
     "harga": 4500000,
     "hargaSale": 1850000,
-    "jumlah": 1,
+    "jumlah": 0,
+    "arsip": true,
     "deskripsi": "- ready size 38.5 \n- small defect",
     "foto": [
       "images/produk/p116-1.jpg",
