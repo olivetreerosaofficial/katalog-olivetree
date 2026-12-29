@@ -1631,5 +1631,20 @@ window.PRODUCTS = [
       "images/produk/p132-7.jpg",
       "images/produk/p132-8.jpg"
     ]
+  },
+  {
+    "nama": "Michael Kors Skyler Bootie Extreme Metallic Fabric",
+    "kategori": "Shoes",
+    "harga": 3000000,
+    "hargaSale": 1200000,
+    "jumlah": 1,
+    "deskripsi": "Michael Kors Skyler Bootie – Extreme Metallic Fabric\n\n• Brand: Michael Kors\n• Model: Skyler Bootie\n• Material: Extreme metallic fabric (knit)\n• Details: Slip-on sock style, Michael Kors logo cuff, gold heel detail, wedge sole\n• Color: Cream with gold metallic\n• Size: US 6M\n• Condition: New old series\n• With box, no dustbag",
+    "foto": [
+      "images/produk/p133-1.jpg",
+      "images/produk/p133-2.jpg",
+      "images/produk/p133-3.jpg",
+      "images/produk/p133-4.jpg",
+      "images/produk/p133-5.jpg"
+    ]
   }
 ];
