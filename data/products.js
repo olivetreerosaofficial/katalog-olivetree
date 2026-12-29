@@ -572,8 +572,8 @@ window.PRODUCTS = [
     "kategori": "Shoes",
     "harga": 7500000,
     "hargaSale": 5500000,
-    "jumlah": 3,
-    "deskripsi": "✅ 100% Original & Authentic \n✅ Color: Black and White\n✅ New Old Series\n✅ Ready Black size 36 (1pcs), 35.5 (1pcs)\n✅ Ready White size 35 (1pcs)",
+    "jumlah": 2,
+    "deskripsi": "✅ 100% Original & Authentic \n✅ Color: Black and White\n✅ New Old Series\n✅ Ready Black size 35.5 (1pcs)\n✅ Ready White size 35 (1pcs)",
     "foto": [
       "images/produk/p49-1.jpg",
       "images/produk/p49-2.jpg",
