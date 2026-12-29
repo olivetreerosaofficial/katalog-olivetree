@@ -55,8 +55,12 @@
     return !akhir || Date.now() <= akhir.getTime();
   }
 
-  // Sale utama sudah lewat tanggalnya -> lanjut ke TOKO.saleBerikutnya (kalau ada)
-  if (SALE.aktif && !saleAktif() && TOKO.saleBerikutnya) SALE = TOKO.saleBerikutnya;
+  // Sale utama sudah lewat tanggalnya -> pakai sale pertama di TOKO.saleBerikutnya yang masih berlaku.
+  // Sale utama "aktif: false" mematikan semuanya.
+  if (SALE.aktif) {
+    var antreanSale = [].concat(TOKO.saleBerikutnya || []);
+    while (!saleAktif() && antreanSale.length) SALE = antreanSale.shift();
+  }
 
   function adaDiskon(p) {
     var s = Number(p.hargaSale);

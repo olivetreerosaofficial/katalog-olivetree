@@ -16,13 +16,27 @@ window.TOKO = {
     subjudul: "Diskon spesial akhir tahun, stok terbatas!",
     sampai: "2026-12-31"         // opsional, format TAHUN-BULAN-TANGGAL. Lewat tanggal ini sale berhenti otomatis
   },
-  // Opsional: sale lanjutan. Mulai tampil otomatis begitu tanggal "sampai" di atas lewat.
-  saleBerikutnya: {
-    aktif: true,
-    judul: "Imlek Sale",
-    subjudul: "Diskon spesial Imlek, stok terbatas!",
-    sampai: "2027-02-28"
-  }
+  // Opsional: sale lanjutan, urut dari yang paling dulu. Begitu tanggal "sampai" satu sale lewat,
+  // sale di bawahnya tampil otomatis. Tanpa "sampai" = jalan terus sampai diganti.
+  saleBerikutnya: [
+    {
+      aktif: true,
+      judul: "Imlek Sale",
+      subjudul: "Diskon spesial Imlek, stok terbatas!",
+      sampai: "2027-02-07"
+    },
+    {
+      aktif: true,
+      judul: "Ramadan Sale",
+      subjudul: "Diskon spesial Ramadan & Lebaran, stok terbatas!",
+      sampai: "2027-03-14"
+    },
+    {
+      aktif: true,
+      judul: "Special Price",
+      subjudul: "Harga spesial untuk produk pilihan, stok terbatas!"
+    }
+  ]
 };
 
 window.PRODUCTS = [

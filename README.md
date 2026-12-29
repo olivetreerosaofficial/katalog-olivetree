@@ -17,8 +17,9 @@ Tips: lebar foto ~1000px, ukuran <300KB supaya cepat dibuka.
    Judul row (mis. "End Year Sale"), subjudul, dan tanggal berakhir (`sampai`) bisa diganti.
 3. Row sale muncul di halaman utama. Lewat tanggal `sampai`, atau `aktif: false`,
    semua harga otomatis kembali normal dan row sale hilang.
-4. Mau langsung disambung sale lain? Isi `saleBerikutnya` (judul, subjudul, `sampai`).
-   Sale itu mulai otomatis begitu tanggal `sampai` sale utama lewat.
+4. Mau langsung disambung sale lain? Isi daftar `saleBerikutnya` (judul, subjudul, `sampai`), urut tanggal.
+   Tiap sale mulai otomatis begitu tanggal `sampai` sale sebelumnya lewat.
+   Sale tanpa `sampai` jalan terus sampai diganti. `aktif: false` di `sale` mematikan semuanya.
 
 ## Publish (di akun GitHub-mu sendiri)
 1. Buat repo baru di akunmu, mis. `katalog`.
