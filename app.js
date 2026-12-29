@@ -55,6 +55,9 @@
     return !akhir || Date.now() <= akhir.getTime();
   }
 
+  // Sale utama sudah lewat tanggalnya -> lanjut ke TOKO.saleBerikutnya (kalau ada)
+  if (SALE.aktif && !saleAktif() && TOKO.saleBerikutnya) SALE = TOKO.saleBerikutnya;
+
   function adaDiskon(p) {
     var s = Number(p.hargaSale);
     return saleAktif() && adaHarga(p) && s > 0 && s < Number(p.harga);

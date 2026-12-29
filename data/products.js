@@ -15,6 +15,13 @@ window.TOKO = {
     judul: "End Year Sale",
     subjudul: "Diskon spesial akhir tahun, stok terbatas!",
     sampai: "2026-12-31"         // opsional, format TAHUN-BULAN-TANGGAL. Lewat tanggal ini sale berhenti otomatis
+  },
+  // Opsional: sale lanjutan. Mulai tampil otomatis begitu tanggal "sampai" di atas lewat.
+  saleBerikutnya: {
+    aktif: true,
+    judul: "Imlek Sale",
+    subjudul: "Diskon spesial Imlek, stok terbatas!",
+    sampai: "2027-02-28"
   }
 };
 
